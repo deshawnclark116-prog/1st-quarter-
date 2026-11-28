@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-27T23:04:58.060477+00:00",
+  "generated_at_utc": "2026-11-28T21:57:17.421958+00:00",
   "source": "Immutable 2026-11-13 7 PM and 8 PM pre-tipoff preview files",
   "status_note": "NOT official picks: no confirmed lineups; no line/odds; zero betting ROI evidence.",
   "total_preview_games": 5,
@@ -490,8 +490,8 @@
       ],
       "pre_tipoff_minutes": 3.62,
       "official_q1_team_scores": {
-        "1": 24,
-        "4": 33
+        "4": 33,
+        "1": 24
       },
       "graded_projections": 35,
       "excluded_unverified_participation": 4,
@@ -627,8 +627,8 @@
       "warnings": [],
       "pre_tipoff_minutes": 3.62,
       "official_q1_team_scores": {
-        "29": 35,
-        "3": 28
+        "3": 28,
+        "29": 35
       },
       "graded_projections": 38,
       "excluded_unverified_participation": 0,
