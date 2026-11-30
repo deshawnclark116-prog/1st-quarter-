@@ -1,54 +1,10 @@
 {
-  "generated_at": "2026-11-30T00:47:49.865909+00:00",
-  "start_date": "2026-11-29",
+  "generated_at": "2026-11-30T09:18:49.204355+00:00",
+  "start_date": "2026-11-30",
   "days": 2,
   "sample_size": 6,
   "nba_sample_size": 10,
   "games": [
-    {
-      "id": "401910059",
-      "date": "2026-11-30T01:30Z",
-      "date_et": "2026-11-29T20:30:00-05:00",
-      "sport": "nba",
-      "name": "LA Clippers at Golden State Warriors",
-      "teams": [
-        {
-          "id": "9",
-          "name": "Golden State Warriors",
-          "abbreviation": "GS"
-        },
-        {
-          "id": "12",
-          "name": "LA Clippers",
-          "abbreviation": "LAC"
-        }
-      ],
-      "run_phase": "waiting",
-      "predictions": [],
-      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
-    },
-    {
-      "id": "401910060",
-      "date": "2026-11-30T02:00Z",
-      "date_et": "2026-11-29T21:00:00-05:00",
-      "sport": "nba",
-      "name": "Minnesota Timberwolves at Sacramento Kings",
-      "teams": [
-        {
-          "id": "23",
-          "name": "Sacramento Kings",
-          "abbreviation": "SAC"
-        },
-        {
-          "id": "16",
-          "name": "Minnesota Timberwolves",
-          "abbreviation": "MIN"
-        }
-      ],
-      "run_phase": "waiting",
-      "predictions": [],
-      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
-    },
     {
       "id": "401910061",
       "date": "2026-12-01T00:00Z",
@@ -204,201 +160,180 @@
       "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
     },
     {
-      "id": "401873086",
-      "date": "2026-11-30T01:20Z",
-      "date_et": "2026-11-29T20:20:00-05:00",
-      "sport": "nfl",
-      "name": "Las Vegas Raiders at Cleveland Browns",
+      "id": "401910068",
+      "date": "2026-12-02T00:00Z",
+      "date_et": "2026-12-01T19:00:00-05:00",
+      "sport": "nba",
+      "name": "Indiana Pacers at Cleveland Cavaliers",
       "teams": [
         {
           "id": "5",
-          "name": "Cleveland Browns",
+          "name": "Cleveland Cavaliers",
           "abbreviation": "CLE"
         },
         {
-          "id": "13",
-          "name": "Las Vegas Raiders",
-          "abbreviation": "LV"
+          "id": "11",
+          "name": "Indiana Pacers",
+          "abbreviation": "IND"
         }
       ],
-      "run_phase": "primary",
-      "checked_at": "2026-11-30T00:47:49.865909+00:00",
-      "availability_source": "https://amp.nfl.com/news/nfl-week-12-inactives-players-ruled-out-sunday-2026-season",
-      "excluded": [],
-      "predictions": [
+      "run_phase": "waiting",
+      "predictions": [],
+      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
+    },
+    {
+      "id": "401910069",
+      "date": "2026-12-02T00:00Z",
+      "date_et": "2026-12-01T19:00:00-05:00",
+      "sport": "nba",
+      "name": "Memphis Grizzlies at Philadelphia 76ers",
+      "teams": [
         {
-          "player": "Deshaun Watson",
-          "player_id": "3122840",
-          "team": "Cleveland Browns",
-          "team_id": "5",
-          "metric": "rushing_yards",
-          "estimate": 4.1,
-          "low": 0,
-          "high": 8.2,
-          "games": 5,
-          "recent": [
-            11.0,
-            0.0,
-            0.0,
-            1.0,
-            4.0
-          ],
-          "availability": "active roster; game status unconfirmed"
+          "id": "20",
+          "name": "Philadelphia 76ers",
+          "abbreviation": "PHI"
         },
         {
-          "player": "Harold Fannin Jr.",
-          "player_id": "5083076",
-          "team": "Cleveland Browns",
-          "team_id": "5",
-          "metric": "receiving_yards",
-          "estimate": 3.7,
-          "low": 0,
-          "high": 8.4,
-          "games": 6,
-          "recent": [
-            7.0,
-            0.0,
-            0.0,
-            12.0,
-            0.0,
-            0.0
-          ],
-          "availability": "active roster; game status unconfirmed"
-        },
-        {
-          "player": "KC Concepcion",
-          "player_id": "4870653",
-          "team": "Cleveland Browns",
-          "team_id": "5",
-          "metric": "receiving_yards",
-          "estimate": 9.7,
-          "low": 0,
-          "high": 22.1,
-          "games": 6,
-          "recent": [
-            6.0,
-            11.0,
-            0.0,
-            36.0,
-            0.0,
-            5.0
-          ],
-          "availability": "active roster; game status unconfirmed"
-        },
-        {
-          "player": "Quinshon Judkins",
-          "player_id": "4685702",
-          "team": "Cleveland Browns",
-          "team_id": "5",
-          "metric": "rushing_yards",
-          "estimate": 13.3,
-          "low": 0,
-          "high": 26.9,
-          "games": 5,
-          "recent": [
-            11.0,
-            4.0,
-            8.0,
-            42.0,
-            21.0
-          ],
-          "availability": "active roster; game status unconfirmed"
-        },
-        {
-          "player": "Ashton Jeanty",
-          "player_id": "4890973",
-          "team": "Las Vegas Raiders",
-          "team_id": "13",
-          "metric": "rushing_yards",
-          "estimate": 7.0,
-          "low": 2.6,
-          "high": 11.3,
-          "games": 6,
-          "recent": [
-            9.0,
-            7.0,
-            7.0,
-            0.0,
-            7.0,
-            15.0
-          ],
-          "availability": "active roster; game status unconfirmed"
-        },
-        {
-          "player": "Ian Thomas",
-          "player_id": "4045305",
-          "team": "Las Vegas Raiders",
-          "team_id": "13",
-          "metric": "receiving_yards",
-          "estimate": 4.3,
-          "low": 0,
-          "high": 11.7,
-          "games": 3,
-          "recent": [
-            0.0,
-            13.0,
-            0.0
-          ],
-          "availability": "active roster; game status unconfirmed"
-        },
-        {
-          "player": "Jack Bech",
-          "player_id": "4603186",
-          "team": "Las Vegas Raiders",
-          "team_id": "13",
-          "metric": "receiving_yards",
-          "estimate": 8.5,
-          "low": 1.5,
-          "high": 15.5,
-          "games": 3,
-          "recent": [
-            14.0,
-            0.0,
-            9.0
-          ],
-          "availability": "active roster; game status unconfirmed"
-        },
-        {
-          "player": "Jalen Nailor",
-          "player_id": "4382466",
-          "team": "Las Vegas Raiders",
-          "team_id": "13",
-          "metric": "receiving_yards",
-          "estimate": 5.2,
-          "low": 0,
-          "high": 13.7,
-          "games": 6,
-          "recent": [
-            0.0,
-            0.0,
-            6.0,
-            24.0,
-            7.0,
-            0.0
-          ],
-          "availability": "active roster; game status unconfirmed"
-        },
-        {
-          "player": "Mike Washington Jr.",
-          "player_id": "4686658",
-          "team": "Las Vegas Raiders",
-          "team_id": "13",
-          "metric": "rushing_yards",
-          "estimate": 8.9,
-          "low": 0,
-          "high": 17.9,
-          "games": 6,
-          "recent": [
-            0.0,
-            13.0,
-            4.0,
-            21.0,
-            21.0,
-            0.0
-          ],
-          "availability": "active roster; game status unconfirmed"
+          "id": "29",
+          "name": "Memphis Grizzlies",
+          "abbreviation": "MEM"
         }
-      ]
+      ],
+      "run_phase": "waiting",
+      "predictions": [],
+      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
+    },
+    {
+      "id": "401910070",
+      "date": "2026-12-02T00:30Z",
+      "date_et": "2026-12-01T19:30:00-05:00",
+      "sport": "nba",
+      "name": "Atlanta Hawks at Miami Heat",
+      "teams": [
+        {
+          "id": "14",
+          "name": "Miami Heat",
+          "abbreviation": "MIA"
+        },
+        {
+          "id": "1",
+          "name": "Atlanta Hawks",
+          "abbreviation": "ATL"
+        }
+      ],
+      "run_phase": "waiting",
+      "predictions": [],
+      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
+    },
+    {
+      "id": "401910071",
+      "date": "2026-12-02T01:00Z",
+      "date_et": "2026-12-01T20:00:00-05:00",
+      "sport": "nba",
+      "name": "New York Knicks at Chicago Bulls",
+      "teams": [
+        {
+          "id": "4",
+          "name": "Chicago Bulls",
+          "abbreviation": "CHI"
+        },
+        {
+          "id": "18",
+          "name": "New York Knicks",
+          "abbreviation": "NY"
+        }
+      ],
+      "run_phase": "waiting",
+      "predictions": [],
+      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
+    },
+    {
+      "id": "401910072",
+      "date": "2026-12-02T01:30Z",
+      "date_et": "2026-12-01T20:30:00-05:00",
+      "sport": "nba",
+      "name": "Toronto Raptors at Houston Rockets",
+      "teams": [
+        {
+          "id": "10",
+          "name": "Houston Rockets",
+          "abbreviation": "HOU"
+        },
+        {
+          "id": "28",
+          "name": "Toronto Raptors",
+          "abbreviation": "TOR"
+        }
+      ],
+      "run_phase": "waiting",
+      "predictions": [],
+      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
+    },
+    {
+      "id": "401910073",
+      "date": "2026-12-02T02:00Z",
+      "date_et": "2026-12-01T21:00:00-05:00",
+      "sport": "nba",
+      "name": "LA Clippers at Phoenix Suns",
+      "teams": [
+        {
+          "id": "21",
+          "name": "Phoenix Suns",
+          "abbreviation": "PHX"
+        },
+        {
+          "id": "12",
+          "name": "LA Clippers",
+          "abbreviation": "LAC"
+        }
+      ],
+      "run_phase": "waiting",
+      "predictions": [],
+      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
+    },
+    {
+      "id": "401910075",
+      "date": "2026-12-02T03:00Z",
+      "date_et": "2026-12-01T22:00:00-05:00",
+      "sport": "nba",
+      "name": "Utah Jazz at Golden State Warriors",
+      "teams": [
+        {
+          "id": "9",
+          "name": "Golden State Warriors",
+          "abbreviation": "GS"
+        },
+        {
+          "id": "26",
+          "name": "Utah Jazz",
+          "abbreviation": "UTAH"
+        }
+      ],
+      "run_phase": "waiting",
+      "predictions": [],
+      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
+    },
+    {
+      "id": "401910074",
+      "date": "2026-12-02T04:00Z",
+      "date_et": "2026-12-01T23:00:00-05:00",
+      "sport": "nba",
+      "name": "Minnesota Timberwolves at Portland Trail Blazers",
+      "teams": [
+        {
+          "id": "22",
+          "name": "Portland Trail Blazers",
+          "abbreviation": "POR"
+        },
+        {
+          "id": "16",
+          "name": "Minnesota Timberwolves",
+          "abbreviation": "MIN"
+        }
+      ],
+      "run_phase": "waiting",
+      "predictions": [],
+      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
     },
     {
       "id": "401873094",
