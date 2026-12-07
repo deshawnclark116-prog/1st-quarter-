@@ -1,0 +1,264 @@
+{
+  "snapshot_at": "2026-12-07T00:58:49.603243+00:00",
+  "model_version": "q1_baseline_v1_nfl6",
+  "game_id": "401873107",
+  "sport": "nfl",
+  "date": "2026-12-07T01:20Z",
+  "date_et": "2026-12-06T20:20:00-05:00",
+  "name": "Houston Texans at Pittsburgh Steelers",
+  "teams": [
+    {
+      "id": "23",
+      "name": "Pittsburgh Steelers",
+      "abbreviation": "PIT"
+    },
+    {
+      "id": "34",
+      "name": "Houston Texans",
+      "abbreviation": "HOU"
+    }
+  ],
+  "lineup_status": null,
+  "lineup_source": null,
+  "availability_source": "https://amp.nfl.com/news/nfl-week-13-inactives-players-ruled-out-sunday-2026-season",
+  "predictions": [
+    {
+      "player": "DK Metcalf",
+      "player_id": "4047650",
+      "team": "Pittsburgh Steelers",
+      "team_id": "23",
+      "metric": "receiving_yards",
+      "estimate": 9.2,
+      "low": 0,
+      "high": 18.7,
+      "games": 6,
+      "recent": [
+        27.0,
+        2.0,
+        0.0,
+        4.0,
+        5.0,
+        0.0
+      ],
+      "availability": "active roster; game status unconfirmed"
+    },
+    {
+      "player": "Germie Bernard",
+      "player_id": "4685261",
+      "team": "Pittsburgh Steelers",
+      "team_id": "23",
+      "metric": "receiving_yards",
+      "estimate": 19.7,
+      "low": 0,
+      "high": 39.7,
+      "games": 6,
+      "recent": [
+        58.0,
+        6.0,
+        0.0,
+        6.0,
+        6.0,
+        6.0
+      ],
+      "availability": "active roster; game status unconfirmed"
+    },
+    {
+      "player": "Jaylen Warren",
+      "player_id": "4569987",
+      "team": "Pittsburgh Steelers",
+      "team_id": "23",
+      "metric": "rushing_yards",
+      "estimate": 17.6,
+      "low": 0,
+      "high": 38.5,
+      "games": 6,
+      "recent": [
+        16.0,
+        4.0,
+        3.0,
+        65.0,
+        13.0,
+        20.0
+      ],
+      "availability": "active roster; game status unconfirmed"
+    },
+    {
+      "player": "Pat Freiermuth",
+      "player_id": "4361411",
+      "team": "Pittsburgh Steelers",
+      "team_id": "23",
+      "metric": "receiving_yards",
+      "estimate": 3.4,
+      "low": 0,
+      "high": 7.5,
+      "games": 6,
+      "recent": [
+        0.0,
+        10.0,
+        0.0,
+        7.0,
+        0.0,
+        0.0
+      ],
+      "availability": "active roster; game status unconfirmed"
+    },
+    {
+      "player": "Rico Dowdle",
+      "player_id": "4038815",
+      "team": "Pittsburgh Steelers",
+      "team_id": "23",
+      "metric": "rushing_yards",
+      "estimate": 9.7,
+      "low": 0.3,
+      "high": 19.1,
+      "games": 6,
+      "recent": [
+        16.0,
+        1.0,
+        0.0,
+        27.0,
+        5.0,
+        11.0
+      ],
+      "availability": "active roster; game status unconfirmed"
+    },
+    {
+      "player": "C.J. Stroud",
+      "player_id": "4432577",
+      "team": "Houston Texans",
+      "team_id": "34",
+      "metric": "passing_yards",
+      "estimate": 74.4,
+      "low": 42.8,
+      "high": 105.9,
+      "games": 6,
+      "recent": [
+        77.0,
+        58.0,
+        127.0,
+        68.0,
+        22.0,
+        54.0
+      ],
+      "availability": "active roster; game status unconfirmed"
+    },
+    {
+      "player": "C.J. Stroud",
+      "player_id": "4432577",
+      "team": "Houston Texans",
+      "team_id": "34",
+      "metric": "rushing_yards",
+      "estimate": 6.7,
+      "low": 0,
+      "high": 13.4,
+      "games": 6,
+      "recent": [
+        2.0,
+        4.0,
+        18.0,
+        12.0,
+        0.0,
+        0.0
+      ],
+      "availability": "active roster; game status unconfirmed"
+    },
+    {
+      "player": "Dalton Schultz",
+      "player_id": "3117256",
+      "team": "Houston Texans",
+      "team_id": "34",
+      "metric": "receiving_yards",
+      "estimate": 4.7,
+      "low": 0,
+      "high": 12.6,
+      "games": 6,
+      "recent": [
+        0.0,
+        11.0,
+        0.0,
+        0.0,
+        21.0,
+        1.0
+      ],
+      "availability": "active roster; game status unconfirmed"
+    },
+    {
+      "player": "Nico Collins",
+      "player_id": "4258173",
+      "team": "Houston Texans",
+      "team_id": "34",
+      "metric": "receiving_yards",
+      "estimate": 30.1,
+      "low": 13.6,
+      "high": 46.5,
+      "games": 6,
+      "recent": [
+        18.0,
+        42.0,
+        47.0,
+        28.0,
+        0.0,
+        42.0
+      ],
+      "availability": "active roster; game status unconfirmed"
+    },
+    {
+      "player": "Woody Marks",
+      "player_id": "4429059",
+      "team": "Houston Texans",
+      "team_id": "34",
+      "metric": "receiving_yards",
+      "estimate": 8.0,
+      "low": 1.3,
+      "high": 14.7,
+      "games": 5,
+      "recent": [
+        12.0,
+        15.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "availability": "active roster; game status unconfirmed"
+    },
+    {
+      "player": "Woody Marks",
+      "player_id": "4429059",
+      "team": "Houston Texans",
+      "team_id": "34",
+      "metric": "rushing_yards",
+      "estimate": 8.4,
+      "low": 3.7,
+      "high": 13.1,
+      "games": 5,
+      "recent": [
+        7.0,
+        14.0,
+        10.0,
+        0.0,
+        5.0
+      ],
+      "availability": "active roster; game status unconfirmed"
+    },
+    {
+      "player": "Xavier Hutchinson",
+      "player_id": "4686422",
+      "team": "Houston Texans",
+      "team_id": "34",
+      "metric": "receiving_yards",
+      "estimate": 11.7,
+      "low": 0,
+      "high": 26.4,
+      "games": 6,
+      "recent": [
+        0.0,
+        2.0,
+        36.0,
+        29.0,
+        0.0,
+        5.0
+      ],
+      "availability": "active roster; game status unconfirmed"
+    }
+  ]
+}
