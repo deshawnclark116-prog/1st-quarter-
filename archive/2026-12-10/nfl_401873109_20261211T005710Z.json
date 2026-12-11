@@ -1,0 +1,333 @@
+{
+  "snapshot_at": "2026-12-11T00:57:10.973369+00:00",
+  "model_version": "q1_baseline_v1_nfl6",
+  "game_id": "401873109",
+  "sport": "nfl",
+  "date": "2026-12-11T01:15Z",
+  "date_et": "2026-12-10T20:15:00-05:00",
+  "name": "Minnesota Vikings at New England Patriots",
+  "teams": [
+    {
+      "id": "17",
+      "name": "New England Patriots",
+      "abbreviation": "NE"
+    },
+    {
+      "id": "16",
+      "name": "Minnesota Vikings",
+      "abbreviation": "MIN"
+    }
+  ],
+  "lineup_status": null,
+  "lineup_source": null,
+  "availability_source": "https://amp.nfl.com/news/week-14-thursday-night-inactives-minnesota-vikings-at-new-england-patriots",
+  "predictions": [
+    {
+      "player": "Corey Kiner",
+      "player_id": "4431431",
+      "team": "New England Patriots",
+      "team_id": "17",
+      "metric": "rushing_yards",
+      "estimate": 6.1,
+      "low": 0,
+      "high": 13.8,
+      "games": 6,
+      "recent": [
+        7.0,
+        0.0,
+        10.0,
+        0.0,
+        22.0,
+        2.0
+      ],
+      "availability": "active roster; game status unconfirmed"
+    },
+    {
+      "player": "DeMario Douglas",
+      "player_id": "4427095",
+      "team": "New England Patriots",
+      "team_id": "17",
+      "metric": "receiving_yards",
+      "estimate": 4.4,
+      "low": 0,
+      "high": 9.3,
+      "games": 6,
+      "recent": [
+        13.0,
+        0.0,
+        4.0,
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "availability": "active roster; game status unconfirmed"
+    },
+    {
+      "player": "Eli Raridon",
+      "player_id": "4831959",
+      "team": "New England Patriots",
+      "team_id": "17",
+      "metric": "receiving_yards",
+      "estimate": 18.9,
+      "low": 0,
+      "high": 41.2,
+      "games": 6,
+      "recent": [
+        62.0,
+        0.0,
+        0.0,
+        0.0,
+        5.0,
+        15.0
+      ],
+      "availability": "active roster; game status unconfirmed"
+    },
+    {
+      "player": "Hunter Henry",
+      "player_id": "3046439",
+      "team": "New England Patriots",
+      "team_id": "17",
+      "metric": "receiving_yards",
+      "estimate": 10.3,
+      "low": 0.4,
+      "high": 20.3,
+      "games": 6,
+      "recent": [
+        0.0,
+        10.0,
+        22.0,
+        9.0,
+        26.0,
+        0.0
+      ],
+      "availability": "active roster; game status unconfirmed"
+    },
+    {
+      "player": "Mack Hollins",
+      "player_id": "2991662",
+      "team": "New England Patriots",
+      "team_id": "17",
+      "metric": "receiving_yards",
+      "estimate": 5.7,
+      "low": 0,
+      "high": 16.4,
+      "games": 4,
+      "recent": [
+        0.0,
+        0.0,
+        26.0,
+        5.0
+      ],
+      "availability": "active roster; game status unconfirmed"
+    },
+    {
+      "player": "Rhamondre Stevenson",
+      "player_id": "4569173",
+      "team": "New England Patriots",
+      "team_id": "17",
+      "metric": "receiving_yards",
+      "estimate": 8.7,
+      "low": 0,
+      "high": 18.5,
+      "games": 6,
+      "recent": [
+        9.0,
+        21.0,
+        0.0,
+        0.0,
+        0.0,
+        23.0
+      ],
+      "availability": "active roster; game status unconfirmed"
+    },
+    {
+      "player": "Rhamondre Stevenson",
+      "player_id": "4569173",
+      "team": "New England Patriots",
+      "team_id": "17",
+      "metric": "rushing_yards",
+      "estimate": 9.0,
+      "low": 4.6,
+      "high": 13.3,
+      "games": 6,
+      "recent": [
+        9.0,
+        16.0,
+        5.0,
+        3.0,
+        10.0,
+        5.0
+      ],
+      "availability": "active roster; game status unconfirmed"
+    },
+    {
+      "player": "Tommy DeVito",
+      "player_id": "4240391",
+      "team": "New England Patriots",
+      "team_id": "17",
+      "metric": "passing_yards",
+      "estimate": 55.3,
+      "low": 9.8,
+      "high": 100.8,
+      "games": 4,
+      "recent": [
+        113.0,
+        31.0,
+        4.0,
+        0.0
+      ],
+      "availability": "active roster; game status unconfirmed"
+    },
+    {
+      "player": "Tommy DeVito",
+      "player_id": "4240391",
+      "team": "New England Patriots",
+      "team_id": "17",
+      "metric": "rushing_yards",
+      "estimate": 7.2,
+      "low": 0,
+      "high": 15.0,
+      "games": 4,
+      "recent": [
+        18.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "availability": "active roster; game status unconfirmed"
+    },
+    {
+      "player": "Aaron Jones Sr.",
+      "player_id": "3042519",
+      "team": "Minnesota Vikings",
+      "team_id": "16",
+      "metric": "rushing_yards",
+      "estimate": 15.7,
+      "low": 8.1,
+      "high": 23.3,
+      "games": 6,
+      "recent": [
+        28.0,
+        10.0,
+        14.0,
+        11.0,
+        3.0,
+        16.0
+      ],
+      "availability": "active roster; game status unconfirmed"
+    },
+    {
+      "player": "Jordan Mason",
+      "player_id": "4360569",
+      "team": "Minnesota Vikings",
+      "team_id": "16",
+      "metric": "rushing_yards",
+      "estimate": 8.2,
+      "low": 5.9,
+      "high": 10.5,
+      "games": 6,
+      "recent": [
+        7.0,
+        11.0,
+        9.0,
+        6.0,
+        5.0,
+        11.0
+      ],
+      "availability": "active roster; game status unconfirmed"
+    },
+    {
+      "player": "Justin Jefferson",
+      "player_id": "4262921",
+      "team": "Minnesota Vikings",
+      "team_id": "16",
+      "metric": "receiving_yards",
+      "estimate": 36.5,
+      "low": 5.1,
+      "high": 67.9,
+      "games": 6,
+      "recent": [
+        91.0,
+        13.0,
+        29.0,
+        13.0,
+        0.0,
+        0.0
+      ],
+      "availability": "active roster; game status unconfirmed"
+    },
+    {
+      "player": "Kirk Cousins",
+      "player_id": "14880",
+      "team": "Minnesota Vikings",
+      "team_id": "16",
+      "metric": "passing_yards",
+      "estimate": 83.2,
+      "low": 54.1,
+      "high": 112.3,
+      "games": 4,
+      "recent": [
+        121.0,
+        44.0,
+        79.0,
+        58.0
+      ],
+      "availability": "active roster; game status unconfirmed"
+    },
+    {
+      "player": "T.J. Hockenson",
+      "player_id": "4036133",
+      "team": "Minnesota Vikings",
+      "team_id": "16",
+      "metric": "receiving_yards",
+      "estimate": 21.3,
+      "low": 9.2,
+      "high": 33.4,
+      "games": 5,
+      "recent": [
+        12.0,
+        31.0,
+        36.0,
+        3.0,
+        22.0
+      ],
+      "availability": "active roster; game status unconfirmed"
+    },
+    {
+      "player": "Tai Felton",
+      "player_id": "4565185",
+      "team": "Minnesota Vikings",
+      "team_id": "16",
+      "metric": "receiving_yards",
+      "estimate": 5.4,
+      "low": 0.9,
+      "high": 9.9,
+      "games": 4,
+      "recent": [
+        11.0,
+        0.0,
+        5.0,
+        0.0
+      ],
+      "availability": "active roster; game status unconfirmed"
+    },
+    {
+      "player": "Tai Felton",
+      "player_id": "4565185",
+      "team": "Minnesota Vikings",
+      "team_id": "16",
+      "metric": "rushing_yards",
+      "estimate": 8.8,
+      "low": 0,
+      "high": 18.3,
+      "games": 4,
+      "recent": [
+        22.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "availability": "active roster; game status unconfirmed"
+    }
+  ]
+}
