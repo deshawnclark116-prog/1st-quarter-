@@ -1,30 +1,30 @@
 {
-  "sampled_games": 10,
-  "graded_projections": 121,
+  "sampled_games": 11,
+  "graded_projections": 134,
   "by_market": [
     {
       "sport": "nfl",
       "market": "passing_yards",
-      "n": 13,
-      "mae": 24.054,
-      "bias": 1.346,
-      "empirical_range_coverage": 0.462
+      "n": 15,
+      "mae": 24.32,
+      "bias": 3.2,
+      "empirical_range_coverage": 0.533
     },
     {
       "sport": "nfl",
       "market": "receiving_yards",
-      "n": 71,
-      "mae": 9.415,
-      "bias": 1.401,
-      "empirical_range_coverage": 0.704
+      "n": 77,
+      "mae": 9.356,
+      "bias": 1.966,
+      "empirical_range_coverage": 0.714
     },
     {
       "sport": "nfl",
       "market": "rushing_yards",
-      "n": 37,
-      "mae": 9.716,
-      "bias": 1.581,
-      "empirical_range_coverage": 0.541
+      "n": 42,
+      "mae": 9.436,
+      "bias": 1.945,
+      "empirical_range_coverage": 0.548
     }
   ],
   "shadow_comparison": [],
@@ -39,6 +39,6 @@
     "reason": "No verified future games with both estimates graded yet."
   },
   "note": "Accuracy diagnostics only; no odds, betting lines, holdout or net ROI measured. NO challenger automatically promoted.",
-  "snapshots_checked": 10,
+  "snapshots_checked": 11,
   "warnings": []
 }
