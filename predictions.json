@@ -1,68 +1,101 @@
 {
-  "generated_at": "2026-12-12T23:45:43.906687+00:00",
-  "start_date": "2026-12-12",
+  "generated_at": "2026-12-16T23:34:38.188531+00:00",
+  "start_date": "2026-12-16",
   "days": 2,
   "sample_size": 6,
   "nba_sample_size": 10,
   "games": [
     {
-      "id": "401910091",
-      "date": "2026-12-13T00:00Z",
-      "date_et": "2026-12-12T19:00:00-05:00",
+      "id": "401910117",
+      "date": "2026-12-17T00:00Z",
+      "date_et": "2026-12-16T19:00:00-05:00",
       "sport": "nba",
-      "name": "Charlotte Hornets at Washington Wizards",
+      "name": "Washington Wizards at Boston Celtics",
       "teams": [
+        {
+          "id": "2",
+          "name": "Boston Celtics",
+          "abbreviation": "BOS"
+        },
         {
           "id": "27",
           "name": "Washington Wizards",
           "abbreviation": "WSH"
-        },
+        }
+      ],
+      "run_phase": "primary",
+      "checked_at": "2026-12-16T23:34:38.188531+00:00",
+      "excluded": [
+        "Derrick White (out)"
+      ],
+      "predictions": [],
+      "lineup_status": "unconfirmed",
+      "withheld_reason": "NBA starters are not individually confirmed for both teams; no official first-quarter projections."
+    },
+    {
+      "id": "401910118",
+      "date": "2026-12-17T00:00Z",
+      "date_et": "2026-12-16T19:00:00-05:00",
+      "sport": "nba",
+      "name": "LA Clippers at Charlotte Hornets",
+      "teams": [
         {
           "id": "30",
           "name": "Charlotte Hornets",
           "abbreviation": "CHA"
+        },
+        {
+          "id": "12",
+          "name": "LA Clippers",
+          "abbreviation": "LAC"
         }
       ],
-      "run_phase": "retry",
-      "checked_at": "2026-12-12T23:45:43.906687+00:00",
+      "run_phase": "primary",
+      "checked_at": "2026-12-16T23:34:38.188531+00:00",
       "excluded": [],
       "predictions": [],
       "lineup_status": "unconfirmed",
       "withheld_reason": "NBA starters are not individually confirmed for both teams; no official first-quarter projections."
     },
     {
-      "id": "401910092",
-      "date": "2026-12-13T00:30Z",
-      "date_et": "2026-12-12T19:30:00-05:00",
+      "id": "401910119",
+      "date": "2026-12-17T00:00Z",
+      "date_et": "2026-12-16T19:00:00-05:00",
       "sport": "nba",
-      "name": "Orlando Magic at Philadelphia 76ers",
+      "name": "Phoenix Suns at Detroit Pistons",
       "teams": [
         {
-          "id": "20",
-          "name": "Philadelphia 76ers",
-          "abbreviation": "PHI"
+          "id": "8",
+          "name": "Detroit Pistons",
+          "abbreviation": "DET"
         },
         {
-          "id": "19",
-          "name": "Orlando Magic",
-          "abbreviation": "ORL"
+          "id": "21",
+          "name": "Phoenix Suns",
+          "abbreviation": "PHX"
         }
       ],
-      "run_phase": "waiting",
+      "run_phase": "primary",
+      "checked_at": "2026-12-16T23:34:38.188531+00:00",
+      "excluded": [
+        "Collin Gillespie (out)",
+        "Isaiah Joe (out)"
+      ],
       "predictions": [],
-      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
+      "lineup_status": "unconfirmed",
+      "withheld_reason": "NBA starters are not individually confirmed for both teams; no official first-quarter projections."
     },
     {
-      "id": "401910093",
-      "date": "2026-12-13T01:00Z",
-      "date_et": "2026-12-12T20:00:00-05:00",
+      "id": "401910120",
+      "date": "2026-12-17T00:00Z",
+      "date_et": "2026-12-16T19:00:00-05:00",
       "sport": "nba",
-      "name": "Golden State Warriors at Cleveland Cavaliers",
+      "name": "Golden State Warriors at Indiana Pacers",
       "teams": [
         {
-          "id": "5",
-          "name": "Cleveland Cavaliers",
-          "abbreviation": "CLE"
+          "id": "11",
+          "name": "Indiana Pacers",
+          "abbreviation": "IND"
         },
         {
           "id": "9",
@@ -70,21 +103,139 @@
           "abbreviation": "GS"
         }
       ],
+      "run_phase": "primary",
+      "checked_at": "2026-12-16T23:34:38.188531+00:00",
+      "excluded": [
+        "Stephen Curry (out)"
+      ],
+      "predictions": [],
+      "lineup_status": "unconfirmed",
+      "withheld_reason": "NBA starters are not individually confirmed for both teams; no official first-quarter projections."
+    },
+    {
+      "id": "401910121",
+      "date": "2026-12-17T00:00Z",
+      "date_et": "2026-12-16T19:00:00-05:00",
+      "sport": "nba",
+      "name": "Cleveland Cavaliers at Orlando Magic",
+      "teams": [
+        {
+          "id": "19",
+          "name": "Orlando Magic",
+          "abbreviation": "ORL"
+        },
+        {
+          "id": "5",
+          "name": "Cleveland Cavaliers",
+          "abbreviation": "CLE"
+        }
+      ],
+      "run_phase": "primary",
+      "checked_at": "2026-12-16T23:34:38.188531+00:00",
+      "excluded": [],
+      "predictions": [],
+      "lineup_status": "unconfirmed",
+      "withheld_reason": "NBA starters are not individually confirmed for both teams; no official first-quarter projections."
+    },
+    {
+      "id": "401910122",
+      "date": "2026-12-17T00:30Z",
+      "date_et": "2026-12-16T19:30:00-05:00",
+      "sport": "nba",
+      "name": "Dallas Mavericks at Brooklyn Nets",
+      "teams": [
+        {
+          "id": "17",
+          "name": "Brooklyn Nets",
+          "abbreviation": "BKN"
+        },
+        {
+          "id": "6",
+          "name": "Dallas Mavericks",
+          "abbreviation": "DAL"
+        }
+      ],
       "run_phase": "waiting",
       "predictions": [],
       "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
     },
     {
-      "id": "401910094",
-      "date": "2026-12-13T01:30Z",
-      "date_et": "2026-12-12T20:30:00-05:00",
+      "id": "401910123",
+      "date": "2026-12-17T00:30Z",
+      "date_et": "2026-12-16T19:30:00-05:00",
       "sport": "nba",
-      "name": "New York Knicks at Miami Heat",
+      "name": "San Antonio Spurs at Toronto Raptors",
       "teams": [
+        {
+          "id": "28",
+          "name": "Toronto Raptors",
+          "abbreviation": "TOR"
+        },
+        {
+          "id": "24",
+          "name": "San Antonio Spurs",
+          "abbreviation": "SA"
+        }
+      ],
+      "run_phase": "waiting",
+      "predictions": [],
+      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
+    },
+    {
+      "id": "401910124",
+      "date": "2026-12-17T01:00Z",
+      "date_et": "2026-12-16T20:00:00-05:00",
+      "sport": "nba",
+      "name": "Utah Jazz at Chicago Bulls",
+      "teams": [
+        {
+          "id": "4",
+          "name": "Chicago Bulls",
+          "abbreviation": "CHI"
+        },
+        {
+          "id": "26",
+          "name": "Utah Jazz",
+          "abbreviation": "UTAH"
+        }
+      ],
+      "run_phase": "waiting",
+      "predictions": [],
+      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
+    },
+    {
+      "id": "401910125",
+      "date": "2026-12-17T01:00Z",
+      "date_et": "2026-12-16T20:00:00-05:00",
+      "sport": "nba",
+      "name": "Miami Heat at Memphis Grizzlies",
+      "teams": [
+        {
+          "id": "29",
+          "name": "Memphis Grizzlies",
+          "abbreviation": "MEM"
+        },
         {
           "id": "14",
           "name": "Miami Heat",
           "abbreviation": "MIA"
+        }
+      ],
+      "run_phase": "waiting",
+      "predictions": [],
+      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
+    },
+    {
+      "id": "401910126",
+      "date": "2026-12-17T01:00Z",
+      "date_et": "2026-12-16T20:00:00-05:00",
+      "sport": "nba",
+      "name": "New York Knicks at New Orleans Pelicans",
+      "teams": [
+        {
+          "id": "3",
+          "name": "New Orleans Pelicans",
+          "abbreviation": "NO"
         },
         {
           "id": "18",
@@ -97,43 +248,65 @@
       "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
     },
     {
-      "id": "401910095",
-      "date": "2026-12-13T02:00Z",
-      "date_et": "2026-12-12T21:00:00-05:00",
+      "id": "401910127",
+      "date": "2026-12-17T01:00Z",
+      "date_et": "2026-12-16T20:00:00-05:00",
       "sport": "nba",
-      "name": "Minnesota Timberwolves at Phoenix Suns",
+      "name": "Sacramento Kings at Oklahoma City Thunder",
       "teams": [
         {
-          "id": "21",
-          "name": "Phoenix Suns",
-          "abbreviation": "PHX"
+          "id": "25",
+          "name": "Oklahoma City Thunder",
+          "abbreviation": "OKC"
         },
+        {
+          "id": "23",
+          "name": "Sacramento Kings",
+          "abbreviation": "SAC"
+        }
+      ],
+      "run_phase": "waiting",
+      "predictions": [],
+      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
+    },
+    {
+      "id": "401910128",
+      "date": "2026-12-17T01:30Z",
+      "date_et": "2026-12-16T20:30:00-05:00",
+      "sport": "nba",
+      "name": "Milwaukee Bucks at Houston Rockets",
+      "teams": [
+        {
+          "id": "10",
+          "name": "Houston Rockets",
+          "abbreviation": "HOU"
+        },
+        {
+          "id": "15",
+          "name": "Milwaukee Bucks",
+          "abbreviation": "MIL"
+        }
+      ],
+      "run_phase": "waiting",
+      "predictions": [],
+      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
+    },
+    {
+      "id": "401910129",
+      "date": "2026-12-17T02:30Z",
+      "date_et": "2026-12-16T21:30:00-05:00",
+      "sport": "nba",
+      "name": "Los Angeles Lakers at Minnesota Timberwolves",
+      "teams": [
         {
           "id": "16",
           "name": "Minnesota Timberwolves",
           "abbreviation": "MIN"
-        }
-      ],
-      "run_phase": "waiting",
-      "predictions": [],
-      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
-    },
-    {
-      "id": "401910096",
-      "date": "2026-12-13T02:30Z",
-      "date_et": "2026-12-12T21:30:00-05:00",
-      "sport": "nba",
-      "name": "Denver Nuggets at Utah Jazz",
-      "teams": [
-        {
-          "id": "26",
-          "name": "Utah Jazz",
-          "abbreviation": "UTAH"
         },
         {
-          "id": "7",
-          "name": "Denver Nuggets",
-          "abbreviation": "DEN"
+          "id": "13",
+          "name": "Los Angeles Lakers",
+          "abbreviation": "LAL"
         }
       ],
       "run_phase": "waiting",
@@ -141,16 +314,60 @@
       "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
     },
     {
-      "id": "401910097",
-      "date": "2026-12-13T03:00Z",
-      "date_et": "2026-12-12T22:00:00-05:00",
+      "id": "401910130",
+      "date": "2026-12-18T00:00Z",
+      "date_et": "2026-12-17T19:00:00-05:00",
       "sport": "nba",
-      "name": "Atlanta Hawks at Portland Trail Blazers",
+      "name": "Portland Trail Blazers at Indiana Pacers",
       "teams": [
+        {
+          "id": "11",
+          "name": "Indiana Pacers",
+          "abbreviation": "IND"
+        },
         {
           "id": "22",
           "name": "Portland Trail Blazers",
           "abbreviation": "POR"
+        }
+      ],
+      "run_phase": "waiting",
+      "predictions": [],
+      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
+    },
+    {
+      "id": "401910131",
+      "date": "2026-12-18T00:00Z",
+      "date_et": "2026-12-17T19:00:00-05:00",
+      "sport": "nba",
+      "name": "Dallas Mavericks at Philadelphia 76ers",
+      "teams": [
+        {
+          "id": "20",
+          "name": "Philadelphia 76ers",
+          "abbreviation": "PHI"
+        },
+        {
+          "id": "6",
+          "name": "Dallas Mavericks",
+          "abbreviation": "DAL"
+        }
+      ],
+      "run_phase": "waiting",
+      "predictions": [],
+      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
+    },
+    {
+      "id": "401910132",
+      "date": "2026-12-18T02:00Z",
+      "date_et": "2026-12-17T21:00:00-05:00",
+      "sport": "nba",
+      "name": "Atlanta Hawks at Denver Nuggets",
+      "teams": [
+        {
+          "id": "7",
+          "name": "Denver Nuggets",
+          "abbreviation": "DEN"
         },
         {
           "id": "1",
@@ -163,417 +380,21 @@
       "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
     },
     {
-      "id": "401910098",
-      "date": "2026-12-13T20:00Z",
-      "date_et": "2026-12-13T15:00:00-05:00",
-      "sport": "nba",
-      "name": "Boston Celtics at Brooklyn Nets",
-      "teams": [
-        {
-          "id": "17",
-          "name": "Brooklyn Nets",
-          "abbreviation": "BKN"
-        },
-        {
-          "id": "2",
-          "name": "Boston Celtics",
-          "abbreviation": "BOS"
-        }
-      ],
-      "run_phase": "waiting",
-      "predictions": [],
-      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
-    },
-    {
-      "id": "401910099",
-      "date": "2026-12-13T20:30Z",
-      "date_et": "2026-12-13T15:30:00-05:00",
-      "sport": "nba",
-      "name": "Toronto Raptors at Oklahoma City Thunder",
-      "teams": [
-        {
-          "id": "25",
-          "name": "Oklahoma City Thunder",
-          "abbreviation": "OKC"
-        },
-        {
-          "id": "28",
-          "name": "Toronto Raptors",
-          "abbreviation": "TOR"
-        }
-      ],
-      "run_phase": "waiting",
-      "predictions": [],
-      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
-    },
-    {
-      "id": "401910100",
-      "date": "2026-12-13T22:00Z",
-      "date_et": "2026-12-13T17:00:00-05:00",
-      "sport": "nba",
-      "name": "Detroit Pistons at Indiana Pacers",
-      "teams": [
-        {
-          "id": "11",
-          "name": "Indiana Pacers",
-          "abbreviation": "IND"
-        },
-        {
-          "id": "8",
-          "name": "Detroit Pistons",
-          "abbreviation": "DET"
-        }
-      ],
-      "run_phase": "waiting",
-      "predictions": [],
-      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
-    },
-    {
-      "id": "401910101",
-      "date": "2026-12-13T23:00Z",
-      "date_et": "2026-12-13T18:00:00-05:00",
-      "sport": "nba",
-      "name": "Houston Rockets at Chicago Bulls",
-      "teams": [
-        {
-          "id": "4",
-          "name": "Chicago Bulls",
-          "abbreviation": "CHI"
-        },
-        {
-          "id": "10",
-          "name": "Houston Rockets",
-          "abbreviation": "HOU"
-        }
-      ],
-      "run_phase": "waiting",
-      "predictions": [],
-      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
-    },
-    {
-      "id": "401910102",
-      "date": "2026-12-14T00:00Z",
-      "date_et": "2026-12-13T19:00:00-05:00",
-      "sport": "nba",
-      "name": "LA Clippers at San Antonio Spurs",
-      "teams": [
-        {
-          "id": "24",
-          "name": "San Antonio Spurs",
-          "abbreviation": "SA"
-        },
-        {
-          "id": "12",
-          "name": "LA Clippers",
-          "abbreviation": "LAC"
-        }
-      ],
-      "run_phase": "waiting",
-      "predictions": [],
-      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
-    },
-    {
-      "id": "401910103",
-      "date": "2026-12-14T02:00Z",
-      "date_et": "2026-12-13T21:00:00-05:00",
-      "sport": "nba",
-      "name": "New Orleans Pelicans at Sacramento Kings",
-      "teams": [
-        {
-          "id": "23",
-          "name": "Sacramento Kings",
-          "abbreviation": "SAC"
-        },
-        {
-          "id": "3",
-          "name": "New Orleans Pelicans",
-          "abbreviation": "NO"
-        }
-      ],
-      "run_phase": "waiting",
-      "predictions": [],
-      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
-    },
-    {
-      "id": "401873119",
-      "date": "2026-12-13T18:00Z",
-      "date_et": "2026-12-13T13:00:00-05:00",
+      "id": "401873124",
+      "date": "2026-12-18T01:15Z",
+      "date_et": "2026-12-17T20:15:00-05:00",
       "sport": "nfl",
-      "name": "Kansas City Chiefs at Cincinnati Bengals",
+      "name": "San Francisco 49ers at Los Angeles Chargers",
       "teams": [
-        {
-          "id": "4",
-          "name": "Cincinnati Bengals",
-          "abbreviation": "CIN"
-        },
-        {
-          "id": "12",
-          "name": "Kansas City Chiefs",
-          "abbreviation": "KC"
-        }
-      ],
-      "run_phase": "waiting",
-      "predictions": [],
-      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
-    },
-    {
-      "id": "401873110",
-      "date": "2026-12-13T18:00Z",
-      "date_et": "2026-12-13T13:00:00-05:00",
-      "sport": "nfl",
-      "name": "Atlanta Falcons at Cleveland Browns",
-      "teams": [
-        {
-          "id": "5",
-          "name": "Cleveland Browns",
-          "abbreviation": "CLE"
-        },
-        {
-          "id": "1",
-          "name": "Atlanta Falcons",
-          "abbreviation": "ATL"
-        }
-      ],
-      "run_phase": "waiting",
-      "predictions": [],
-      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
-    },
-    {
-      "id": "401873117",
-      "date": "2026-12-13T18:00Z",
-      "date_et": "2026-12-13T13:00:00-05:00",
-      "sport": "nfl",
-      "name": "Tennessee Titans at Detroit Lions",
-      "teams": [
-        {
-          "id": "8",
-          "name": "Detroit Lions",
-          "abbreviation": "DET"
-        },
-        {
-          "id": "10",
-          "name": "Tennessee Titans",
-          "abbreviation": "TEN"
-        }
-      ],
-      "run_phase": "waiting",
-      "predictions": [],
-      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
-    },
-    {
-      "id": "401873111",
-      "date": "2026-12-13T18:00Z",
-      "date_et": "2026-12-13T13:00:00-05:00",
-      "sport": "nfl",
-      "name": "Chicago Bears at Miami Dolphins",
-      "teams": [
-        {
-          "id": "15",
-          "name": "Miami Dolphins",
-          "abbreviation": "MIA"
-        },
-        {
-          "id": "3",
-          "name": "Chicago Bears",
-          "abbreviation": "CHI"
-        }
-      ],
-      "run_phase": "waiting",
-      "predictions": [],
-      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
-    },
-    {
-      "id": "401873112",
-      "date": "2026-12-13T18:00Z",
-      "date_et": "2026-12-13T13:00:00-05:00",
-      "sport": "nfl",
-      "name": "Denver Broncos at New York Jets",
-      "teams": [
-        {
-          "id": "20",
-          "name": "New York Jets",
-          "abbreviation": "NYJ"
-        },
-        {
-          "id": "7",
-          "name": "Denver Broncos",
-          "abbreviation": "DEN"
-        }
-      ],
-      "run_phase": "waiting",
-      "predictions": [],
-      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
-    },
-    {
-      "id": "401873114",
-      "date": "2026-12-13T18:00Z",
-      "date_et": "2026-12-13T13:00:00-05:00",
-      "sport": "nfl",
-      "name": "Indianapolis Colts at Philadelphia Eagles",
-      "teams": [
-        {
-          "id": "21",
-          "name": "Philadelphia Eagles",
-          "abbreviation": "PHI"
-        },
-        {
-          "id": "11",
-          "name": "Indianapolis Colts",
-          "abbreviation": "IND"
-        }
-      ],
-      "run_phase": "waiting",
-      "predictions": [],
-      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
-    },
-    {
-      "id": "401873113",
-      "date": "2026-12-13T18:00Z",
-      "date_et": "2026-12-13T13:00:00-05:00",
-      "sport": "nfl",
-      "name": "Houston Texans at Washington Commanders",
-      "teams": [
-        {
-          "id": "28",
-          "name": "Washington Commanders",
-          "abbreviation": "WSH"
-        },
-        {
-          "id": "34",
-          "name": "Houston Texans",
-          "abbreviation": "HOU"
-        }
-      ],
-      "run_phase": "waiting",
-      "predictions": [],
-      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
-    },
-    {
-      "id": "401873115",
-      "date": "2026-12-13T18:00Z",
-      "date_et": "2026-12-13T13:00:00-05:00",
-      "sport": "nfl",
-      "name": "New Orleans Saints at Carolina Panthers",
-      "teams": [
-        {
-          "id": "29",
-          "name": "Carolina Panthers",
-          "abbreviation": "CAR"
-        },
-        {
-          "id": "18",
-          "name": "New Orleans Saints",
-          "abbreviation": "NO"
-        }
-      ],
-      "run_phase": "waiting",
-      "predictions": [],
-      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
-    },
-    {
-      "id": "401873116",
-      "date": "2026-12-13T18:00Z",
-      "date_et": "2026-12-13T13:00:00-05:00",
-      "sport": "nfl",
-      "name": "Tampa Bay Buccaneers at Baltimore Ravens",
-      "teams": [
-        {
-          "id": "33",
-          "name": "Baltimore Ravens",
-          "abbreviation": "BAL"
-        },
-        {
-          "id": "27",
-          "name": "Tampa Bay Buccaneers",
-          "abbreviation": "TB"
-        }
-      ],
-      "run_phase": "waiting",
-      "predictions": [],
-      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
-    },
-    {
-      "id": "401873118",
-      "date": "2026-12-13T21:05Z",
-      "date_et": "2026-12-13T16:05:00-05:00",
-      "sport": "nfl",
-      "name": "Los Angeles Chargers at Las Vegas Raiders",
-      "teams": [
-        {
-          "id": "13",
-          "name": "Las Vegas Raiders",
-          "abbreviation": "LV"
-        },
         {
           "id": "24",
           "name": "Los Angeles Chargers",
           "abbreviation": "LAC"
-        }
-      ],
-      "run_phase": "waiting",
-      "predictions": [],
-      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
-    },
-    {
-      "id": "401873120",
-      "date": "2026-12-13T21:25Z",
-      "date_et": "2026-12-13T16:25:00-05:00",
-      "sport": "nfl",
-      "name": "Los Angeles Rams at San Francisco 49ers",
-      "teams": [
+        },
         {
           "id": "25",
           "name": "San Francisco 49ers",
           "abbreviation": "SF"
-        },
-        {
-          "id": "14",
-          "name": "Los Angeles Rams",
-          "abbreviation": "LAR"
-        }
-      ],
-      "run_phase": "waiting",
-      "predictions": [],
-      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
-    },
-    {
-      "id": "401873121",
-      "date": "2026-12-13T21:25Z",
-      "date_et": "2026-12-13T16:25:00-05:00",
-      "sport": "nfl",
-      "name": "New York Giants at Seattle Seahawks",
-      "teams": [
-        {
-          "id": "26",
-          "name": "Seattle Seahawks",
-          "abbreviation": "SEA"
-        },
-        {
-          "id": "19",
-          "name": "New York Giants",
-          "abbreviation": "NYG"
-        }
-      ],
-      "run_phase": "waiting",
-      "predictions": [],
-      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
-    },
-    {
-      "id": "401873122",
-      "date": "2026-12-14T01:20Z",
-      "date_et": "2026-12-13T20:20:00-05:00",
-      "sport": "nfl",
-      "name": "Buffalo Bills at Green Bay Packers",
-      "teams": [
-        {
-          "id": "9",
-          "name": "Green Bay Packers",
-          "abbreviation": "GB"
-        },
-        {
-          "id": "2",
-          "name": "Buffalo Bills",
-          "abbreviation": "BUF"
         }
       ],
       "run_phase": "waiting",
