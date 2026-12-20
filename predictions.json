@@ -1,103 +1,10 @@
 {
-  "generated_at": "2026-12-20T20:06:42.376355+00:00",
+  "generated_at": "2026-12-20T23:29:09.167234+00:00",
   "start_date": "2026-12-20",
   "days": 2,
   "sample_size": 6,
   "nba_sample_size": 10,
   "games": [
-    {
-      "id": "401910150",
-      "date": "2026-12-20T20:30Z",
-      "date_et": "2026-12-20T15:30:00-05:00",
-      "sport": "nba",
-      "name": "Houston Rockets at Toronto Raptors",
-      "teams": [
-        {
-          "id": "28",
-          "name": "Toronto Raptors",
-          "abbreviation": "TOR"
-        },
-        {
-          "id": "10",
-          "name": "Houston Rockets",
-          "abbreviation": "HOU"
-        }
-      ],
-      "run_phase": "primary",
-      "checked_at": "2026-12-20T20:06:42.376355+00:00",
-      "excluded": [
-        "Jakob Poeltl (out)"
-      ],
-      "predictions": [],
-      "lineup_status": "unconfirmed",
-      "withheld_reason": "NBA starters are not individually confirmed for both teams; no official first-quarter projections."
-    },
-    {
-      "id": "401910151",
-      "date": "2026-12-20T21:00Z",
-      "date_et": "2026-12-20T16:00:00-05:00",
-      "sport": "nba",
-      "name": "Phoenix Suns at Memphis Grizzlies",
-      "teams": [
-        {
-          "id": "29",
-          "name": "Memphis Grizzlies",
-          "abbreviation": "MEM"
-        },
-        {
-          "id": "21",
-          "name": "Phoenix Suns",
-          "abbreviation": "PHX"
-        }
-      ],
-      "run_phase": "waiting",
-      "predictions": [],
-      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
-    },
-    {
-      "id": "401910152",
-      "date": "2026-12-20T23:00Z",
-      "date_et": "2026-12-20T18:00:00-05:00",
-      "sport": "nba",
-      "name": "Utah Jazz at Cleveland Cavaliers",
-      "teams": [
-        {
-          "id": "5",
-          "name": "Cleveland Cavaliers",
-          "abbreviation": "CLE"
-        },
-        {
-          "id": "26",
-          "name": "Utah Jazz",
-          "abbreviation": "UTAH"
-        }
-      ],
-      "run_phase": "waiting",
-      "predictions": [],
-      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
-    },
-    {
-      "id": "401910153",
-      "date": "2026-12-20T23:00Z",
-      "date_et": "2026-12-20T18:00:00-05:00",
-      "sport": "nba",
-      "name": "Sacramento Kings at Miami Heat",
-      "teams": [
-        {
-          "id": "14",
-          "name": "Miami Heat",
-          "abbreviation": "MIA"
-        },
-        {
-          "id": "23",
-          "name": "Sacramento Kings",
-          "abbreviation": "SAC"
-        }
-      ],
-      "run_phase": "waiting",
-      "predictions": [],
-      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
-    },
     {
       "id": "401910154",
       "date": "2026-12-21T00:00Z",
@@ -116,9 +23,15 @@
           "abbreviation": "OKC"
         }
       ],
-      "run_phase": "waiting",
+      "run_phase": "primary",
+      "checked_at": "2026-12-20T23:29:09.167234+00:00",
+      "excluded": [
+        "Ajay Mitchell (out)",
+        "Jaylin Williams (out)"
+      ],
       "predictions": [],
-      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
+      "lineup_status": "unconfirmed",
+      "withheld_reason": "NBA starters are not individually confirmed for both teams; no official first-quarter projections."
     },
     {
       "id": "401910155",
@@ -138,9 +51,15 @@
           "abbreviation": "SA"
         }
       ],
-      "run_phase": "waiting",
+      "run_phase": "primary",
+      "checked_at": "2026-12-20T23:29:09.167234+00:00",
+      "excluded": [
+        "Tobias Harris (out)",
+        "Trendon Watford (out)"
+      ],
       "predictions": [],
-      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
+      "lineup_status": "unconfirmed",
+      "withheld_reason": "NBA starters are not individually confirmed for both teams; no official first-quarter projections."
     },
     {
       "id": "401910156",
@@ -422,72 +341,6 @@
           "id": "7",
           "name": "Denver Nuggets",
           "abbreviation": "DEN"
-        }
-      ],
-      "run_phase": "waiting",
-      "predictions": [],
-      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
-    },
-    {
-      "id": "401873135",
-      "date": "2026-12-20T21:05Z",
-      "date_et": "2026-12-20T16:05:00-05:00",
-      "sport": "nfl",
-      "name": "New York Jets at Arizona Cardinals",
-      "teams": [
-        {
-          "id": "22",
-          "name": "Arizona Cardinals",
-          "abbreviation": "ARI"
-        },
-        {
-          "id": "20",
-          "name": "New York Jets",
-          "abbreviation": "NYJ"
-        }
-      ],
-      "run_phase": "waiting",
-      "predictions": [],
-      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
-    },
-    {
-      "id": "401873137",
-      "date": "2026-12-20T21:25Z",
-      "date_et": "2026-12-20T16:25:00-05:00",
-      "sport": "nfl",
-      "name": "Denver Broncos at Las Vegas Raiders",
-      "teams": [
-        {
-          "id": "13",
-          "name": "Las Vegas Raiders",
-          "abbreviation": "LV"
-        },
-        {
-          "id": "7",
-          "name": "Denver Broncos",
-          "abbreviation": "DEN"
-        }
-      ],
-      "run_phase": "waiting",
-      "predictions": [],
-      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
-    },
-    {
-      "id": "401873136",
-      "date": "2026-12-20T21:25Z",
-      "date_et": "2026-12-20T16:25:00-05:00",
-      "sport": "nfl",
-      "name": "Dallas Cowboys at Los Angeles Rams",
-      "teams": [
-        {
-          "id": "14",
-          "name": "Los Angeles Rams",
-          "abbreviation": "LAR"
-        },
-        {
-          "id": "6",
-          "name": "Dallas Cowboys",
-          "abbreviation": "DAL"
         }
       ],
       "run_phase": "waiting",
