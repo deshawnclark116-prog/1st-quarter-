@@ -1,42 +1,14 @@
 # Experimental first-quarter baseline
 
-Generated: Fri Dec 25, 12:27 PM EST
-Window starts: 2026-12-25 Eastern (2 days); NBA up to 10 and NFL up to 6 prior games per team.
+Generated: Sat Dec 26, 05:55 PM EST
+Window starts: 2026-12-26 Eastern (2 days); NBA up to 10 and NFL up to 6 prior games per team.
 Game times are shown in Eastern time (EST or EDT). Games already started when the report runs are excluded.
 
 Current team rosters and listed Out/Doubtful injuries are checked before a player is shown. NFL projections require NFL.com's published game-day inactive list; they are withheld until it can be verified. NFL passing estimates show the team's most recent lead passer. Tonight's starter and participation are not confirmed. Estimates use each player's recent first-quarter results, weighted toward newer games. Ranges show roughly one observed standard deviation around the estimate; they are not calibrated probabilities. Late lineup changes and matchup adjustments are not reflected. NFL yardage comes from play descriptions and may miss unusual or corrected plays. This baseline has not yet shown predictive improvement in a backtest.
 
-## NBA: Miami Heat at Boston Celtics — Fri Dec 25, 02:30 PM EST
-
-Awaiting first lineup check approximately 30 minutes before scheduled tipoff.
-
-## NBA: Philadelphia 76ers at Los Angeles Lakers — Fri Dec 25, 05:00 PM EST
-
-Awaiting first lineup check approximately 30 minutes before scheduled tipoff.
-
-## NBA: Oklahoma City Thunder at Minnesota Timberwolves — Fri Dec 25, 08:00 PM EST
-
-Awaiting first lineup check approximately 30 minutes before scheduled tipoff.
-
-## NBA: Denver Nuggets at Golden State Warriors — Fri Dec 25, 10:30 PM EST
-
-Awaiting first lineup check approximately 30 minutes before scheduled tipoff.
-
-## NBA: Portland Trail Blazers at Washington Wizards — Sat Dec 26, 01:00 PM EST
-
-Awaiting first lineup check approximately 30 minutes before scheduled tipoff.
-
-## NBA: Charlotte Hornets at Atlanta Hawks — Sat Dec 26, 03:30 PM EST
-
-Awaiting first lineup check approximately 30 minutes before scheduled tipoff.
-
-## NBA: Indiana Pacers at Utah Jazz — Sat Dec 26, 05:00 PM EST
-
-Awaiting first lineup check approximately 30 minutes before scheduled tipoff.
-
 ## NBA: New Orleans Pelicans at Brooklyn Nets — Sat Dec 26, 06:00 PM EST
 
-Awaiting first lineup check approximately 30 minutes before scheduled tipoff.
+NBA starters are not individually confirmed for both teams; no official first-quarter projections.
 
 ## NBA: Toronto Raptors at Orlando Magic — Sat Dec 26, 07:00 PM EST
 
@@ -54,22 +26,90 @@ Awaiting first lineup check approximately 30 minutes before scheduled tipoff.
 
 Awaiting first lineup check approximately 30 minutes before scheduled tipoff.
 
-## NFL: Green Bay Packers at Chicago Bears — Fri Dec 25, 01:00 PM EST
-
-NFL.com game-day inactive list is not yet available or could not be verified.
-
-## NFL: Buffalo Bills at Denver Broncos — Fri Dec 25, 04:30 PM EST
+## NBA: Oklahoma City Thunder at Houston Rockets — Sun Dec 27, 03:30 PM EST
 
 Awaiting first lineup check approximately 30 minutes before scheduled tipoff.
 
-## NFL: Los Angeles Rams at Seattle Seahawks — Fri Dec 25, 08:15 PM EST
+## NBA: Washington Wizards at Cleveland Cavaliers — Sun Dec 27, 06:00 PM EST
 
 Awaiting first lineup check approximately 30 minutes before scheduled tipoff.
 
-## NFL: Cincinnati Bengals at Indianapolis Colts — Sat Dec 26, 04:30 PM EST
+## NBA: Charlotte Hornets at Miami Heat — Sun Dec 27, 06:00 PM EST
+
+Awaiting first lineup check approximately 30 minutes before scheduled tipoff.
+
+## NBA: Brooklyn Nets at New York Knicks — Sun Dec 27, 06:00 PM EST
+
+Awaiting first lineup check approximately 30 minutes before scheduled tipoff.
+
+## NBA: Milwaukee Bucks at Orlando Magic — Sun Dec 27, 06:00 PM EST
+
+Awaiting first lineup check approximately 30 minutes before scheduled tipoff.
+
+## NBA: Utah Jazz at Sacramento Kings — Sun Dec 27, 06:00 PM EST
+
+Awaiting first lineup check approximately 30 minutes before scheduled tipoff.
+
+## NBA: Portland Trail Blazers at Detroit Pistons — Sun Dec 27, 07:00 PM EST
+
+Awaiting first lineup check approximately 30 minutes before scheduled tipoff.
+
+## NBA: Atlanta Hawks at San Antonio Spurs — Sun Dec 27, 07:00 PM EST
+
+Awaiting first lineup check approximately 30 minutes before scheduled tipoff.
+
+## NBA: Indiana Pacers at Denver Nuggets — Sun Dec 27, 08:00 PM EST
+
+Awaiting first lineup check approximately 30 minutes before scheduled tipoff.
+
+## NBA: Minnesota Timberwolves at Golden State Warriors — Sun Dec 27, 08:30 PM EST
+
+Awaiting first lineup check approximately 30 minutes before scheduled tipoff.
+
+## NBA: Philadelphia 76ers at LA Clippers — Sun Dec 27, 09:00 PM EST
+
+Awaiting first lineup check approximately 30 minutes before scheduled tipoff.
+
+## NBA: Memphis Grizzlies at Los Angeles Lakers — Sun Dec 27, 09:00 PM EST
 
 Awaiting first lineup check approximately 30 minutes before scheduled tipoff.
 
 ## NFL: Washington Commanders at Minnesota Vikings — Sat Dec 26, 08:00 PM EST
+
+Awaiting first lineup check approximately 30 minutes before scheduled tipoff.
+
+## NFL: Tampa Bay Buccaneers at Atlanta Falcons — Sun Dec 27, 01:00 PM EST
+
+Awaiting first lineup check approximately 30 minutes before scheduled tipoff.
+
+## NFL: Los Angeles Chargers at Miami Dolphins — Sun Dec 27, 01:00 PM EST
+
+Awaiting first lineup check approximately 30 minutes before scheduled tipoff.
+
+## NFL: Arizona Cardinals at New Orleans Saints — Sun Dec 27, 01:00 PM EST
+
+Awaiting first lineup check approximately 30 minutes before scheduled tipoff.
+
+## NFL: New England Patriots at New York Jets — Sun Dec 27, 01:00 PM EST
+
+Awaiting first lineup check approximately 30 minutes before scheduled tipoff.
+
+## NFL: Carolina Panthers at Pittsburgh Steelers — Sun Dec 27, 01:00 PM EST
+
+Awaiting first lineup check approximately 30 minutes before scheduled tipoff.
+
+## NFL: Cleveland Browns at Baltimore Ravens — Sun Dec 27, 01:00 PM EST
+
+Awaiting first lineup check approximately 30 minutes before scheduled tipoff.
+
+## NFL: Tennessee Titans at Las Vegas Raiders — Sun Dec 27, 04:05 PM EST
+
+Awaiting first lineup check approximately 30 minutes before scheduled tipoff.
+
+## NFL: San Francisco 49ers at Kansas City Chiefs — Sun Dec 27, 04:25 PM EST
+
+Awaiting first lineup check approximately 30 minutes before scheduled tipoff.
+
+## NFL: Jacksonville Jaguars at Dallas Cowboys — Sun Dec 27, 08:20 PM EST
 
 Awaiting first lineup check approximately 30 minutes before scheduled tipoff.
