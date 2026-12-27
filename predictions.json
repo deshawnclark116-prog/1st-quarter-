@@ -1,149 +1,10 @@
 {
-  "generated_at": "2026-12-27T20:00:20.959117+00:00",
+  "generated_at": "2026-12-27T23:31:36.911195+00:00",
   "start_date": "2026-12-27",
   "days": 2,
   "sample_size": 6,
   "nba_sample_size": 10,
   "games": [
-    {
-      "id": "401910195",
-      "date": "2026-12-27T20:30Z",
-      "date_et": "2026-12-27T15:30:00-05:00",
-      "sport": "nba",
-      "name": "Oklahoma City Thunder at Houston Rockets",
-      "teams": [
-        {
-          "id": "10",
-          "name": "Houston Rockets",
-          "abbreviation": "HOU"
-        },
-        {
-          "id": "25",
-          "name": "Oklahoma City Thunder",
-          "abbreviation": "OKC"
-        }
-      ],
-      "run_phase": "primary",
-      "checked_at": "2026-12-27T20:00:20.959117+00:00",
-      "excluded": [
-        "Alex Caruso (out)",
-        "Isaiah Hartenstein (out)",
-        "Shai Gilgeous-Alexander (out)"
-      ],
-      "predictions": [],
-      "lineup_status": "unconfirmed",
-      "withheld_reason": "NBA starters are not individually confirmed for both teams; no official first-quarter projections."
-    },
-    {
-      "id": "401910196",
-      "date": "2026-12-27T23:00Z",
-      "date_et": "2026-12-27T18:00:00-05:00",
-      "sport": "nba",
-      "name": "Washington Wizards at Cleveland Cavaliers",
-      "teams": [
-        {
-          "id": "5",
-          "name": "Cleveland Cavaliers",
-          "abbreviation": "CLE"
-        },
-        {
-          "id": "27",
-          "name": "Washington Wizards",
-          "abbreviation": "WSH"
-        }
-      ],
-      "run_phase": "waiting",
-      "predictions": [],
-      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
-    },
-    {
-      "id": "401910197",
-      "date": "2026-12-27T23:00Z",
-      "date_et": "2026-12-27T18:00:00-05:00",
-      "sport": "nba",
-      "name": "Charlotte Hornets at Miami Heat",
-      "teams": [
-        {
-          "id": "14",
-          "name": "Miami Heat",
-          "abbreviation": "MIA"
-        },
-        {
-          "id": "30",
-          "name": "Charlotte Hornets",
-          "abbreviation": "CHA"
-        }
-      ],
-      "run_phase": "waiting",
-      "predictions": [],
-      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
-    },
-    {
-      "id": "401910198",
-      "date": "2026-12-27T23:00Z",
-      "date_et": "2026-12-27T18:00:00-05:00",
-      "sport": "nba",
-      "name": "Brooklyn Nets at New York Knicks",
-      "teams": [
-        {
-          "id": "18",
-          "name": "New York Knicks",
-          "abbreviation": "NY"
-        },
-        {
-          "id": "17",
-          "name": "Brooklyn Nets",
-          "abbreviation": "BKN"
-        }
-      ],
-      "run_phase": "waiting",
-      "predictions": [],
-      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
-    },
-    {
-      "id": "401910199",
-      "date": "2026-12-27T23:00Z",
-      "date_et": "2026-12-27T18:00:00-05:00",
-      "sport": "nba",
-      "name": "Milwaukee Bucks at Orlando Magic",
-      "teams": [
-        {
-          "id": "19",
-          "name": "Orlando Magic",
-          "abbreviation": "ORL"
-        },
-        {
-          "id": "15",
-          "name": "Milwaukee Bucks",
-          "abbreviation": "MIL"
-        }
-      ],
-      "run_phase": "waiting",
-      "predictions": [],
-      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
-    },
-    {
-      "id": "401910200",
-      "date": "2026-12-27T23:00Z",
-      "date_et": "2026-12-27T18:00:00-05:00",
-      "sport": "nba",
-      "name": "Utah Jazz at Sacramento Kings",
-      "teams": [
-        {
-          "id": "23",
-          "name": "Sacramento Kings",
-          "abbreviation": "SAC"
-        },
-        {
-          "id": "26",
-          "name": "Utah Jazz",
-          "abbreviation": "UTAH"
-        }
-      ],
-      "run_phase": "waiting",
-      "predictions": [],
-      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
-    },
     {
       "id": "401910201",
       "date": "2026-12-28T00:00Z",
@@ -162,9 +23,16 @@
           "abbreviation": "POR"
         }
       ],
-      "run_phase": "waiting",
+      "run_phase": "primary",
+      "checked_at": "2026-12-27T23:31:36.911195+00:00",
+      "excluded": [
+        "John Collins (out)",
+        "Robert Williams III (out)",
+        "Tolu Smith (out)"
+      ],
       "predictions": [],
-      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
+      "lineup_status": "unconfirmed",
+      "withheld_reason": "NBA starters are not individually confirmed for both teams; no official first-quarter projections."
     },
     {
       "id": "401910202",
@@ -184,9 +52,15 @@
           "abbreviation": "ATL"
         }
       ],
-      "run_phase": "waiting",
+      "run_phase": "primary",
+      "checked_at": "2026-12-27T23:31:36.911195+00:00",
+      "excluded": [
+        "Corey Kispert (out)",
+        "Victor Wembanyama (out)"
+      ],
       "predictions": [],
-      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
+      "lineup_status": "unconfirmed",
+      "withheld_reason": "NBA starters are not individually confirmed for both teams; no official first-quarter projections."
     },
     {
       "id": "401910203",
@@ -358,50 +232,6 @@
           "id": "16",
           "name": "Minnesota Timberwolves",
           "abbreviation": "MIN"
-        }
-      ],
-      "run_phase": "waiting",
-      "predictions": [],
-      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
-    },
-    {
-      "id": "401873152",
-      "date": "2026-12-27T21:05Z",
-      "date_et": "2026-12-27T16:05:00-05:00",
-      "sport": "nfl",
-      "name": "Tennessee Titans at Las Vegas Raiders",
-      "teams": [
-        {
-          "id": "13",
-          "name": "Las Vegas Raiders",
-          "abbreviation": "LV"
-        },
-        {
-          "id": "10",
-          "name": "Tennessee Titans",
-          "abbreviation": "TEN"
-        }
-      ],
-      "run_phase": "waiting",
-      "predictions": [],
-      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
-    },
-    {
-      "id": "401873153",
-      "date": "2026-12-27T21:25Z",
-      "date_et": "2026-12-27T16:25:00-05:00",
-      "sport": "nfl",
-      "name": "San Francisco 49ers at Kansas City Chiefs",
-      "teams": [
-        {
-          "id": "12",
-          "name": "Kansas City Chiefs",
-          "abbreviation": "KC"
-        },
-        {
-          "id": "25",
-          "name": "San Francisco 49ers",
-          "abbreviation": "SF"
         }
       ],
       "run_phase": "waiting",
