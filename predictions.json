@@ -1,129 +1,10 @@
 {
-  "generated_at": "2027-01-01T23:59:19.642438+00:00",
-  "start_date": "2027-01-01",
+  "generated_at": "2027-01-02T17:45:31.071719+00:00",
+  "start_date": "2027-01-02",
   "days": 2,
   "sample_size": 6,
   "nba_sample_size": 10,
   "games": [
-    {
-      "id": "401910236",
-      "date": "2027-01-02T00:30Z",
-      "date_et": "2027-01-01T19:30:00-05:00",
-      "sport": "nba",
-      "name": "Orlando Magic at Detroit Pistons",
-      "teams": [
-        {
-          "id": "8",
-          "name": "Detroit Pistons",
-          "abbreviation": "DET"
-        },
-        {
-          "id": "19",
-          "name": "Orlando Magic",
-          "abbreviation": "ORL"
-        }
-      ],
-      "run_phase": "primary",
-      "checked_at": "2027-01-01T23:59:19.642438+00:00",
-      "excluded": [],
-      "predictions": [],
-      "lineup_status": "unconfirmed",
-      "withheld_reason": "NBA starters are not individually confirmed for both teams; no official first-quarter projections."
-    },
-    {
-      "id": "401910237",
-      "date": "2027-01-02T00:30Z",
-      "date_et": "2027-01-01T19:30:00-05:00",
-      "sport": "nba",
-      "name": "LA Clippers at Toronto Raptors",
-      "teams": [
-        {
-          "id": "28",
-          "name": "Toronto Raptors",
-          "abbreviation": "TOR"
-        },
-        {
-          "id": "12",
-          "name": "LA Clippers",
-          "abbreviation": "LAC"
-        }
-      ],
-      "run_phase": "primary",
-      "checked_at": "2027-01-01T23:59:19.642438+00:00",
-      "excluded": [
-        "Darius Garland (out)",
-        "Jakob Poeltl (out)"
-      ],
-      "predictions": [],
-      "lineup_status": "unconfirmed",
-      "withheld_reason": "NBA starters are not individually confirmed for both teams; no official first-quarter projections."
-    },
-    {
-      "id": "401910238",
-      "date": "2027-01-02T01:00Z",
-      "date_et": "2027-01-01T20:00:00-05:00",
-      "sport": "nba",
-      "name": "Philadelphia 76ers at Milwaukee Bucks",
-      "teams": [
-        {
-          "id": "15",
-          "name": "Milwaukee Bucks",
-          "abbreviation": "MIL"
-        },
-        {
-          "id": "20",
-          "name": "Philadelphia 76ers",
-          "abbreviation": "PHI"
-        }
-      ],
-      "run_phase": "waiting",
-      "predictions": [],
-      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
-    },
-    {
-      "id": "401910239",
-      "date": "2027-01-02T01:30Z",
-      "date_et": "2027-01-01T20:30:00-05:00",
-      "sport": "nba",
-      "name": "Dallas Mavericks at Houston Rockets",
-      "teams": [
-        {
-          "id": "10",
-          "name": "Houston Rockets",
-          "abbreviation": "HOU"
-        },
-        {
-          "id": "6",
-          "name": "Dallas Mavericks",
-          "abbreviation": "DAL"
-        }
-      ],
-      "run_phase": "waiting",
-      "predictions": [],
-      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
-    },
-    {
-      "id": "401910240",
-      "date": "2027-01-02T02:30Z",
-      "date_et": "2027-01-01T21:30:00-05:00",
-      "sport": "nba",
-      "name": "Boston Celtics at Utah Jazz",
-      "teams": [
-        {
-          "id": "26",
-          "name": "Utah Jazz",
-          "abbreviation": "UTAH"
-        },
-        {
-          "id": "2",
-          "name": "Boston Celtics",
-          "abbreviation": "BOS"
-        }
-      ],
-      "run_phase": "waiting",
-      "predictions": [],
-      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
-    },
     {
       "id": "401910241",
       "date": "2027-01-02T18:00Z",
@@ -142,9 +23,16 @@
           "abbreviation": "CLE"
         }
       ],
-      "run_phase": "waiting",
+      "run_phase": "retry",
+      "checked_at": "2027-01-02T17:45:31.071719+00:00",
+      "excluded": [
+        "Craig Porter Jr. (out)",
+        "Jarrett Allen (out)",
+        "Ryan Kalkbrenner (out)"
+      ],
       "predictions": [],
-      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
+      "lineup_status": "unconfirmed",
+      "withheld_reason": "NBA starters are not individually confirmed for both teams; no official first-quarter projections."
     },
     {
       "id": "401910242",
@@ -345,6 +233,182 @@
       "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
     },
     {
+      "id": "401910251",
+      "date": "2027-01-03T22:00Z",
+      "date_et": "2027-01-03T17:00:00-05:00",
+      "sport": "nba",
+      "name": "Detroit Pistons at Denver Nuggets",
+      "teams": [
+        {
+          "id": "7",
+          "name": "Denver Nuggets",
+          "abbreviation": "DEN"
+        },
+        {
+          "id": "8",
+          "name": "Detroit Pistons",
+          "abbreviation": "DET"
+        }
+      ],
+      "run_phase": "waiting",
+      "predictions": [],
+      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
+    },
+    {
+      "id": "401910252",
+      "date": "2027-01-03T22:30Z",
+      "date_et": "2027-01-03T17:30:00-05:00",
+      "sport": "nba",
+      "name": "Charlotte Hornets at Milwaukee Bucks",
+      "teams": [
+        {
+          "id": "15",
+          "name": "Milwaukee Bucks",
+          "abbreviation": "MIL"
+        },
+        {
+          "id": "30",
+          "name": "Charlotte Hornets",
+          "abbreviation": "CHA"
+        }
+      ],
+      "run_phase": "waiting",
+      "predictions": [],
+      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
+    },
+    {
+      "id": "401910253",
+      "date": "2027-01-03T23:00Z",
+      "date_et": "2027-01-03T18:00:00-05:00",
+      "sport": "nba",
+      "name": "Memphis Grizzlies at Orlando Magic",
+      "teams": [
+        {
+          "id": "19",
+          "name": "Orlando Magic",
+          "abbreviation": "ORL"
+        },
+        {
+          "id": "29",
+          "name": "Memphis Grizzlies",
+          "abbreviation": "MEM"
+        }
+      ],
+      "run_phase": "waiting",
+      "predictions": [],
+      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
+    },
+    {
+      "id": "401910254",
+      "date": "2027-01-04T00:00Z",
+      "date_et": "2027-01-03T19:00:00-05:00",
+      "sport": "nba",
+      "name": "Los Angeles Lakers at Toronto Raptors",
+      "teams": [
+        {
+          "id": "28",
+          "name": "Toronto Raptors",
+          "abbreviation": "TOR"
+        },
+        {
+          "id": "13",
+          "name": "Los Angeles Lakers",
+          "abbreviation": "LAL"
+        }
+      ],
+      "run_phase": "waiting",
+      "predictions": [],
+      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
+    },
+    {
+      "id": "401910255",
+      "date": "2027-01-04T00:00Z",
+      "date_et": "2027-01-03T19:00:00-05:00",
+      "sport": "nba",
+      "name": "LA Clippers at Washington Wizards",
+      "teams": [
+        {
+          "id": "27",
+          "name": "Washington Wizards",
+          "abbreviation": "WSH"
+        },
+        {
+          "id": "12",
+          "name": "LA Clippers",
+          "abbreviation": "LAC"
+        }
+      ],
+      "run_phase": "waiting",
+      "predictions": [],
+      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
+    },
+    {
+      "id": "401910256",
+      "date": "2027-01-04T00:00Z",
+      "date_et": "2027-01-03T19:00:00-05:00",
+      "sport": "nba",
+      "name": "Cleveland Cavaliers at Houston Rockets",
+      "teams": [
+        {
+          "id": "10",
+          "name": "Houston Rockets",
+          "abbreviation": "HOU"
+        },
+        {
+          "id": "5",
+          "name": "Cleveland Cavaliers",
+          "abbreviation": "CLE"
+        }
+      ],
+      "run_phase": "waiting",
+      "predictions": [],
+      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
+    },
+    {
+      "id": "401910257",
+      "date": "2027-01-04T00:00Z",
+      "date_et": "2027-01-03T19:00:00-05:00",
+      "sport": "nba",
+      "name": "San Antonio Spurs at Minnesota Timberwolves",
+      "teams": [
+        {
+          "id": "16",
+          "name": "Minnesota Timberwolves",
+          "abbreviation": "MIN"
+        },
+        {
+          "id": "24",
+          "name": "San Antonio Spurs",
+          "abbreviation": "SA"
+        }
+      ],
+      "run_phase": "waiting",
+      "predictions": [],
+      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
+    },
+    {
+      "id": "401910258",
+      "date": "2027-01-04T01:00Z",
+      "date_et": "2027-01-03T20:00:00-05:00",
+      "sport": "nba",
+      "name": "Sacramento Kings at Oklahoma City Thunder",
+      "teams": [
+        {
+          "id": "25",
+          "name": "Oklahoma City Thunder",
+          "abbreviation": "OKC"
+        },
+        {
+          "id": "23",
+          "name": "Sacramento Kings",
+          "abbreviation": "SAC"
+        }
+      ],
+      "run_phase": "waiting",
+      "predictions": [],
+      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
+    },
+    {
       "id": "401873160",
       "date": "2027-01-02T21:30Z",
       "date_et": "2027-01-02T16:30:00-05:00",
@@ -382,6 +446,270 @@
           "id": "12",
           "name": "Kansas City Chiefs",
           "abbreviation": "KC"
+        }
+      ],
+      "run_phase": "waiting",
+      "predictions": [],
+      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
+    },
+    {
+      "id": "401873164",
+      "date": "2027-01-03T18:00Z",
+      "date_et": "2027-01-03T13:00:00-05:00",
+      "sport": "nfl",
+      "name": "New Orleans Saints at Atlanta Falcons",
+      "teams": [
+        {
+          "id": "1",
+          "name": "Atlanta Falcons",
+          "abbreviation": "ATL"
+        },
+        {
+          "id": "18",
+          "name": "New Orleans Saints",
+          "abbreviation": "NO"
+        }
+      ],
+      "run_phase": "waiting",
+      "predictions": [],
+      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
+    },
+    {
+      "id": "401873162",
+      "date": "2027-01-03T18:00Z",
+      "date_et": "2027-01-03T13:00:00-05:00",
+      "sport": "nfl",
+      "name": "Indianapolis Colts at Cleveland Browns",
+      "teams": [
+        {
+          "id": "5",
+          "name": "Cleveland Browns",
+          "abbreviation": "CLE"
+        },
+        {
+          "id": "11",
+          "name": "Indianapolis Colts",
+          "abbreviation": "IND"
+        }
+      ],
+      "run_phase": "waiting",
+      "predictions": [],
+      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
+    },
+    {
+      "id": "401873165",
+      "date": "2027-01-03T18:00Z",
+      "date_et": "2027-01-03T13:00:00-05:00",
+      "sport": "nfl",
+      "name": "New York Giants at Dallas Cowboys",
+      "teams": [
+        {
+          "id": "6",
+          "name": "Dallas Cowboys",
+          "abbreviation": "DAL"
+        },
+        {
+          "id": "19",
+          "name": "New York Giants",
+          "abbreviation": "NYG"
+        }
+      ],
+      "run_phase": "waiting",
+      "predictions": [],
+      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
+    },
+    {
+      "id": "401873166",
+      "date": "2027-01-03T18:00Z",
+      "date_et": "2027-01-03T13:00:00-05:00",
+      "sport": "nfl",
+      "name": "Pittsburgh Steelers at Tennessee Titans",
+      "teams": [
+        {
+          "id": "10",
+          "name": "Tennessee Titans",
+          "abbreviation": "TEN"
+        },
+        {
+          "id": "23",
+          "name": "Pittsburgh Steelers",
+          "abbreviation": "PIT"
+        }
+      ],
+      "run_phase": "waiting",
+      "predictions": [],
+      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
+    },
+    {
+      "id": "401873161",
+      "date": "2027-01-03T18:00Z",
+      "date_et": "2027-01-03T13:00:00-05:00",
+      "sport": "nfl",
+      "name": "Buffalo Bills at Miami Dolphins",
+      "teams": [
+        {
+          "id": "15",
+          "name": "Miami Dolphins",
+          "abbreviation": "MIA"
+        },
+        {
+          "id": "2",
+          "name": "Buffalo Bills",
+          "abbreviation": "BUF"
+        }
+      ],
+      "run_phase": "waiting",
+      "predictions": [],
+      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
+    },
+    {
+      "id": "401873163",
+      "date": "2027-01-03T18:00Z",
+      "date_et": "2027-01-03T13:00:00-05:00",
+      "sport": "nfl",
+      "name": "Minnesota Vikings at New York Jets",
+      "teams": [
+        {
+          "id": "20",
+          "name": "New York Jets",
+          "abbreviation": "NYJ"
+        },
+        {
+          "id": "16",
+          "name": "Minnesota Vikings",
+          "abbreviation": "MIN"
+        }
+      ],
+      "run_phase": "waiting",
+      "predictions": [],
+      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
+    },
+    {
+      "id": "401873159",
+      "date": "2027-01-03T18:00Z",
+      "date_et": "2027-01-03T13:00:00-05:00",
+      "sport": "nfl",
+      "name": "Los Angeles Rams at Tampa Bay Buccaneers",
+      "teams": [
+        {
+          "id": "27",
+          "name": "Tampa Bay Buccaneers",
+          "abbreviation": "TB"
+        },
+        {
+          "id": "14",
+          "name": "Los Angeles Rams",
+          "abbreviation": "LAR"
+        }
+      ],
+      "run_phase": "waiting",
+      "predictions": [],
+      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
+    },
+    {
+      "id": "401873167",
+      "date": "2027-01-03T18:00Z",
+      "date_et": "2027-01-03T13:00:00-05:00",
+      "sport": "nfl",
+      "name": "Seattle Seahawks at Carolina Panthers",
+      "teams": [
+        {
+          "id": "29",
+          "name": "Carolina Panthers",
+          "abbreviation": "CAR"
+        },
+        {
+          "id": "26",
+          "name": "Seattle Seahawks",
+          "abbreviation": "SEA"
+        }
+      ],
+      "run_phase": "waiting",
+      "predictions": [],
+      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
+    },
+    {
+      "id": "401873168",
+      "date": "2027-01-03T21:05Z",
+      "date_et": "2027-01-03T16:05:00-05:00",
+      "sport": "nfl",
+      "name": "Las Vegas Raiders at Arizona Cardinals",
+      "teams": [
+        {
+          "id": "22",
+          "name": "Arizona Cardinals",
+          "abbreviation": "ARI"
+        },
+        {
+          "id": "13",
+          "name": "Las Vegas Raiders",
+          "abbreviation": "LV"
+        }
+      ],
+      "run_phase": "waiting",
+      "predictions": [],
+      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
+    },
+    {
+      "id": "401873169",
+      "date": "2027-01-03T21:25Z",
+      "date_et": "2027-01-03T16:25:00-05:00",
+      "sport": "nfl",
+      "name": "Detroit Lions at Chicago Bears",
+      "teams": [
+        {
+          "id": "3",
+          "name": "Chicago Bears",
+          "abbreviation": "CHI"
+        },
+        {
+          "id": "8",
+          "name": "Detroit Lions",
+          "abbreviation": "DET"
+        }
+      ],
+      "run_phase": "waiting",
+      "predictions": [],
+      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
+    },
+    {
+      "id": "401873170",
+      "date": "2027-01-03T21:25Z",
+      "date_et": "2027-01-03T16:25:00-05:00",
+      "sport": "nfl",
+      "name": "Philadelphia Eagles at San Francisco 49ers",
+      "teams": [
+        {
+          "id": "25",
+          "name": "San Francisco 49ers",
+          "abbreviation": "SF"
+        },
+        {
+          "id": "21",
+          "name": "Philadelphia Eagles",
+          "abbreviation": "PHI"
+        }
+      ],
+      "run_phase": "waiting",
+      "predictions": [],
+      "withheld_reason": "Awaiting first lineup check approximately 30 minutes before scheduled tipoff."
+    },
+    {
+      "id": "401873157",
+      "date": "2027-01-04T01:20Z",
+      "date_et": "2027-01-03T20:20:00-05:00",
+      "sport": "nfl",
+      "name": "Denver Broncos at New England Patriots",
+      "teams": [
+        {
+          "id": "17",
+          "name": "New England Patriots",
+          "abbreviation": "NE"
+        },
+        {
+          "id": "7",
+          "name": "Denver Broncos",
+          "abbreviation": "DEN"
         }
       ],
       "run_phase": "waiting",
